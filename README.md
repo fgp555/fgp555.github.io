@@ -1,5 +1,5 @@
 ```sh
-http-server web -c-1
+http-server docs -c-1
 ```
 
 # fgp555.github.io
@@ -23,19 +23,19 @@ http-server web -c-1
 
 ## Estructura y mantenimiento
 
-- `web/`: raíz pública del sitio (HTML, recursos, apps y CV).
+- `docs/`: raíz pública del sitio (HTML, recursos, apps y CV).
 - `scripts/`: mantenimiento local; ejecutar desde la raíz del repositorio.
 - `docs/`: documentación interna, fuera del contenido publicado.
-- `npm run bump-version`: actualiza las versiones de caché en `web/`.
-- `npm run build:pdf`: genera el único PDF en español (máximo 3 páginas) en `web/cv/`.
-- `npm run linkedin:profile`: lee `web/assets/js/data.js`.
+- `npm run build`: actualiza las versiones de caché en `docs/`.
+- `npm run pdf`: genera el único PDF en español (máximo 3 páginas) en `docs/cv/`.
+- `npm run linkedin:profile`: lee `docs/assets/js/data.js`.
 
 ## Publicación
 
-El workflow `.github/workflows/pages.yml` publica únicamente `web/` en GitHub Pages al hacer push a `main`, o mediante ejecución manual.
+El workflow `.github/workflows/pages.yml` publica únicamente `docs/` en GitHub Pages al hacer push a `main`, o mediante ejecución manual.
 En GitHub, configurar **Settings → Pages → Build and deployment → Source → GitHub Actions** antes del despliegue.
-Mantener el dominio personalizado `frankgp.com` en Pages; `web/CNAME` conserva el archivo del dominio.
-Las URLs públicas siguen siendo `/`, `/cv/`, `/portfolio/`, etc.; no llevan `/web/`.
+Mantener el dominio personalizado `frankgp.com` en Pages; `docs/CNAME` conserva el archivo del dominio.
+Las URLs públicas siguen siendo `/`, `/cv/`, `/portfolio/`, etc.; no llevan `/docs/`.
 ## Datos de proyectos
 
-Editar únicamente `web/assets/js/data.js`: `projects` alimenta todo el portafolio. Agregar `cv: { order, summary, achievements }` para incluir un proyecto en el CV y `featured: { order, badge, metric }` para destacarlo en portada. Los textos son solo en español; no se mantienen listas paralelas. Los logros completos se conservan en `details`.
+Editar únicamente `docs/assets/js/data.js`: `projects` alimenta todo el portafolio. Agregar `cv: { order, summary, achievements }` para incluir un proyecto en el CV y `featured: { order, badge, metric }` para destacarlo en portada. Los textos son solo en español; no se mantienen listas paralelas. Los logros completos se conservan en `details`.

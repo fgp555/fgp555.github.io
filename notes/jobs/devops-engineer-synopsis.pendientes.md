@@ -1,5 +1,5 @@
 <!-- Pendientes según la oferta de Synopsis (DevOps Engineer Semi Senior, remoto, Fintech) -->
-<!-- Cruzado contra: web/assets/js/data.js (skills + experienceCV) y docs/roadmap/devops-roadmap.md -->
+<!-- Cruzado contra: docs/assets/js/data.js (skills + experienceCV) y docs/roadmap/devops-roadmap.md -->
 <!-- Gap principal: toda la experiencia real documentada es AWS (Terraform+AWS,
      Lambda, EventBridge, DynamoDB, CloudWatch) — cero Azure en todo el repo. -->
 

@@ -2,7 +2,7 @@
 
 ## Fuente única y español
 
-Editar web/assets/js/data.js. Todo el contenido se mantiene en español; no agregar traducciones ni selector de idioma.
+Editar docs/assets/js/data.js. Todo el contenido se mantiene en español; no agregar traducciones ni selector de idioma.
 
 - projects contiene todos los proyectos del portafolio. Mantener id estable, nombre, descripción, fechas, rol, tecnologías y enlaces una sola vez.
 - projects[].details conserva los logros completos para el detalle del portafolio.
@@ -13,7 +13,7 @@ Editar web/assets/js/data.js. Todo el contenido se mantiene en español; no agre
 
 ## CV y PDF
 
-web/cv/index.html es la fuente para el CV web y el único PDF en español. npm run build:pdf genera web/cv/cv_franklin_gomez_fullstack.pdf. El generador rechaza más de tres páginas y conserva el archivo anterior. Verificar visualmente el PDF al cambiar contenido o estilos; no recortar ni truncar contenido para cumplir el límite.
+docs/cv/index.html es la fuente para el CV web y el único PDF en español. npm run pdf genera docs/cv/cv_franklin_gomez_fullstack.pdf. El generador rechaza más de tres páginas y conserva el archivo anterior. Verificar visualmente el PDF al cambiar contenido o estilos; no recortar ni truncar contenido para cumplir el límite.
 
 ## Portafolio y estilo
 
@@ -21,6 +21,6 @@ El portafolio muestra todos los projects. Capturas en proporción 1920×1200. Re
 
 ## Mantenimiento y publicación
 
-Ejecutar scripts desde la raíz. npm start sirve web/ sin caché. npm run linkedin:profile lee los proyectos y genera texto local, sin publicar en LinkedIn. La raíz pública es web/ y GitHub Pages se configura con GitHub Actions.
+Ejecutar scripts desde la raíz. npm run dev sirve docs/ sin caché. npm run linkedin:profile lee los proyectos y genera texto local, sin publicar en LinkedIn. La raíz pública es docs/ y GitHub Pages se configura con GitHub Actions.
 
 Cuando cambien assets compartidos, la versión de caché debe actualizarse antes del despliegue. No ejecutar npm run bump-version automáticamente: el usuario controla cuándo hacerlo.

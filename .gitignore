@@ -30,11 +30,11 @@ scripts/linkedin/.env
 
 .claude/
 # Favicon público incluido en el sitio
-!/web/favicon-512.webp
+!/docs/favicon-512.webp
 /_site/
 
 # Miniatura SVG de App Publisher
-!/web/assets/images/app-publisher.svg
+!/docs/assets/images/app-publisher.svg
 
 # Miniatura del monitor serverless
-!/web/assets/images/uptime-monitor.svg
+!/docs/assets/images/uptime-monitor.svg

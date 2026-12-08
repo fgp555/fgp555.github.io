@@ -23,7 +23,7 @@ En el formulario de aplicación te van a preguntar tu categoría principal. Con 
 
 ## 3. Materiales que necesitas listos ANTES de aplicar
 
-- **CV en inglés:** ya lo tienes — `web/cv/cv_franklin_gomez_fullstack_en.pdf` (generado desde tu sitio). Es el mismo que usarás aquí, no hace falta uno nuevo.
+- **CV en inglés:** ya lo tienes — `docs/cv/cv_franklin_gomez_fullstack_en.pdf` (generado desde tu sitio). Es el mismo que usarás aquí, no hace falta uno nuevo.
 - **LinkedIn:** https://linkedin.com/in/franklingp — asegúrate de que el headline y el "About" coincidan con el positioning de Upwork (full stack + AWS/Terraform DevOps), Toptal lo revisa.
 - **GitHub:** https://github.com/fgp555 — revisa que tus repos de proyectos reales (fgp-microservices, gio-appointments-project, nere-shipping-project) tengan README decentes; en el skill review y la entrevista live pueden mirarlo.
 - **Portfolio:** tu sitio ya tiene `/portfolio/` con los proyectos reales (Mix&Match, Transpaservic, Briela Sin Fronteras) — llévalo a mano para la entrevista, no hace falta subir nada nuevo a Toptal en esta etapa.

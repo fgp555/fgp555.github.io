@@ -8,7 +8,7 @@ async function main() {
   const browser = await chromium.launch();
   try {
     const page = await browser.newPage();
-    const cvDir = path.join(__dirname, "..", "web", "cv");
+    const cvDir = path.join(__dirname, "..", "docs", "cv");
     await page.goto(pathToFileURL(path.join(cvDir, "index.html")).href, { waitUntil: "networkidle" });
     await page.waitForSelector("#cvExperience .entry");
     await page.emulateMedia({ media: "print" });
