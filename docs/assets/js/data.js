@@ -494,6 +494,7 @@ const SITE_DATA = {
     },
     {
       "id": "e-transportech",
+      "hidden": true,
       "name": "E-Transportech",
       "description": "Diseño y desarrollo de un sitio web responsive para una empresa de transporte con Angular 19 y Node.js/Express, páginas de servicios y formulario de contacto con envío de correos y almacenamiento de consultas.",
       "category": "fullstack",
@@ -821,9 +822,13 @@ const SITE_DATA = {
   ]
 };
 
+function getVisibleProjects() {
+  return SITE_DATA.projects.filter(p => !p.hidden);
+}
+
 function getCVProjects() {
-  return SITE_DATA.projects.filter(p => p.cv).sort((a, b) => a.cv.order - b.cv.order);
+  return getVisibleProjects().filter(p => p.cv).sort((a, b) => a.cv.order - b.cv.order);
 }
 function getFeaturedProjects() {
-  return SITE_DATA.projects.filter(p => p.featured).sort((a, b) => a.featured.order - b.featured.order);
+  return getVisibleProjects().filter(p => p.featured).sort((a, b) => a.featured.order - b.featured.order);
 }

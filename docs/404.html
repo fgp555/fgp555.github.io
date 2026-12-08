@@ -20,10 +20,10 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="assets/css/theme.css?v=20261117T203151" />
-    <link rel="stylesheet" href="assets/css/components.css?v=20261117T203151" />
-    <script src="assets/js/data.js?v=20261117T203151"></script>
-    <script src="assets/js/page-nav.js?v=20261117T203151"></script>
+    <link rel="stylesheet" href="/assets/css/theme.css?v=20261117T203151" />
+    <link rel="stylesheet" href="/assets/css/components.css?v=20261117T203151" />
+    <script src="/assets/js/data.js?v=20261208T120000"></script>
+    <script src="/assets/js/page-nav.js?v=20261117T203151"></script>
     <style>
       html,
       body {
@@ -240,8 +240,31 @@
       <div class="top-row">
         <a href="/" class="logo">FGP<span>_</span></a>
         <button class="theme-toggle" type="button" aria-label="Cambiar tema claro/oscuro" aria-pressed="false">
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg
+            class="icon-sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+            ></path>
+          </svg>
+          <svg
+            class="icon-moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
         </button>
       </div>
     </header>
@@ -269,8 +292,8 @@
         <span class="badge-404">// error 404</span>
         <h1>No pudimos encontrar esta página</h1>
         <p>
-          Puede que el enlace esté roto, que la página se haya movido, o que nunca haya existido. Revisa la URL o
-          vuelve al inicio.
+          Puede que el enlace esté roto, que la página se haya movido, o que nunca haya existido. Revisa la URL o vuelve
+          al inicio.
         </p>
 
         <div class="actions">
@@ -281,7 +304,16 @@
         <form class="search" id="ytSearch" target="_blank" onsubmit="return submitYtSearch(event);">
           <input type="text" id="ytQuery" placeholder="Buscar en YouTube..." aria-label="Buscar" />
           <button type="submit" aria-label="Buscar">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
@@ -298,55 +330,7 @@
       </div>
     </main>
 
-    <script>
-      /* =========================================================
-       🔀 SHORTENER REDIRECT
-       Antes de mostrar el 404, revisa si el path actual
-       coincide con un backHalf registrado y redirige.
-    ========================================================= */
-      const SHORTENER_API = "https://app.frankgp.com/api/shortener/getByBackHalf/";
-      const APP_AUTH = "MY_SECRET_1234";
-
-      function showNotFound() {
-        document.getElementById("checking").classList.add("hidden");
-        document.getElementById("notFoundContent").classList.remove("hidden");
-      }
-
-      async function tryShortenerRedirect() {
-        const backHalf = window.location.pathname.replace(/^\/+|\/+$/g, "");
-
-        // sin backHalf (ej: dominio raíz) -> directo al 404
-        if (!backHalf) {
-          showNotFound();
-          return;
-        }
-
-        try {
-          const res = await fetch(SHORTENER_API + encodeURIComponent(backHalf), {
-            headers: { "x-app-auth": APP_AUTH },
-          });
-
-          if (!res.ok) {
-            showNotFound();
-            return;
-          }
-
-          const data = await res.json();
-
-          if (data && data.destination) {
-            window.location.replace(data.destination);
-            return;
-          }
-
-          showNotFound();
-        } catch (err) {
-          console.error("Shortener lookup failed:", err);
-          showNotFound();
-        }
-      }
-
-      tryShortenerRedirect();
-    </script>
+    <script src="/assets/js/shortlinks.js"></script>
 
     <script>
       // Prefijo fijo para priorizar resultados de tu canal
