@@ -1,6 +1,6 @@
 // Sube el ?v= de los assets compartidos (theme.css, components.css, data.js,
 // page-nav.js) en todas las páginas, usando fecha+hora local como versión.
-// Correr desde la raíz del repo: npm run bump-version
+// Correr desde la raíz del repo: npm run build
 const fs = require("fs");
 const path = require("path");
 
@@ -19,7 +19,7 @@ const files = [
   "services/index.html",
 ];
 
-const root = path.join(__dirname, "..", "web");
+const root = path.join(__dirname, "..", "docs");
 
 files.forEach((file) => {
   const filePath = path.join(root, file);
