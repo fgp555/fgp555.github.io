@@ -1,0 +1,23 @@
+body { min-height: 100vh; display: flex; flex-direction: column; }
+.links-wrap { width: min(100% - 48px, 800px); margin-inline: auto; }
+.links-header { position: sticky; top: 0; z-index: 10; background: var(--header-bg); border-bottom: 1px solid var(--border-soft); backdrop-filter: blur(10px); }
+.header-inner { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.links-brand { font: 700 16px var(--mono); white-space: nowrap; }
+.links-brand span { color: var(--cyan); }
+.links-header nav { display: flex; align-items: center; gap: 24px; font: 500 13px var(--mono); color: var(--text-dim); }
+.links-header nav a:hover, .links-footer a:hover { color: var(--cyan); }
+main { flex: 1; }
+.links-intro { padding: 72px 0 36px; border: 0; }
+.links-intro h1 { font-size: clamp(32px, 5vw, 46px); line-height: 1.15; }
+.links-intro > p:last-child { margin-top: 14px; color: var(--text-dim); }
+.links-section { padding: 0 0 80px; border: 0; }
+.links-list { display: grid; gap: 12px; }
+.shortlink { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 16px; padding: 18px 20px; background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; transition: border-color .15s ease, background-color .15s ease; }
+.shortlink:hover { border-color: var(--cyan); background: var(--bg-elev-2); }
+.shortlink:focus-visible, .links-header a:focus-visible, .links-footer a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.shortlink-name { font: 600 15px var(--mono); color: var(--text); }
+.shortlink-address { grid-column: 1; color: var(--text-dim); font: 13px var(--mono); overflow-wrap: anywhere; }
+.shortlink-arrow { grid-column: 2; grid-row: 1 / 3; align-self: center; color: var(--cyan); font-size: 20px; }
+.links-footer { padding: 28px 0; border-top: 1px solid var(--border); color: var(--text-dim); font: 12px var(--mono); }
+@media (max-width: 480px) { .links-wrap { width: calc(100% - 32px); } .links-header nav { gap: 12px; } .links-intro { padding-top: 48px; } }
+@media (prefers-reduced-motion: reduce) { .shortlink { transition: none; } }

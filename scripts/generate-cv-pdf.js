@@ -15,7 +15,7 @@ async function main() {
     const bytes = await page.pdf({ format: "A4", printBackground: true, margin: { top: "15mm", bottom: "15mm", left: "15mm", right: "15mm" } });
     const count = (await PDFDocument.load(bytes)).getPageCount();
     if (count > 3) throw new Error("El CV tiene " + count + " páginas. Reducir la selección o los textos de projects[].cv; máximo 3. Se conserva el PDF anterior.");
-    fs.writeFileSync(path.join(cvDir, "cv_franklin_gomez_fullstack.pdf"), bytes);
+    fs.writeFileSync(path.join(cvDir, "cv_franklin_gomez_developer.pdf"), bytes);
     console.log("CV en español generado: " + count + " páginas (máximo 3).");
   } finally { await browser.close(); }
 }

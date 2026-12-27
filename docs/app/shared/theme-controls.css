@@ -1,0 +1,14 @@
+.standalone-theme-switch { display: flex; align-items: center; gap: 4px; padding: 4px; border: 1px solid #475569; border-radius: 999px; background: #0f172a; cursor: pointer; }
+.standalone-theme-switch span { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; color: #94a3b8; }
+[data-theme="dark"] .standalone-theme-switch .theme-dark { color: #fff; }
+.standalone-theme-switch:focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }
+.standalone-theme-switch svg { width: 16px; height: 16px; }
+[data-theme="light"] .standalone-theme-switch { background: #fff; border-color: #b6c4d3; }
+[data-theme="light"] .standalone-theme-switch span { color: #52657c; }
+[data-theme="light"] .standalone-theme-switch .theme-light { color: #075d6b; }
+
+.standalone-theme-switch { position: relative; isolation: isolate; }
+.standalone-theme-switch::before { content: ""; position: absolute; z-index: -1; left: 4px; top: 4px; width: 36px; height: 36px; border-radius: 50%; background: #334155; transform: translateX(40px); transition: transform 200ms ease, background-color 200ms ease; }
+[data-theme="light"] .standalone-theme-switch::before { transform: translateX(0); background: #dbeef2; }
+.standalone-theme-switch span { transition: color 200ms ease; }
+@media (prefers-reduced-motion: reduce) { .standalone-theme-switch::before, .standalone-theme-switch span { transition: none; } }

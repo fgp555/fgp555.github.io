@@ -1,0 +1,118 @@
+/* Estilos compartidos con la identidad visual principal. */
+:root {
+  --surface: var(--bg-elev);
+  --surface-hover: var(--bg-elev-2);
+  --surface-raised: var(--bg-elev-2);
+  --accent: var(--cyan);
+  --accent-strong: var(--cyan);
+  --accent-ink: var(--bg);
+  --teal: var(--green);
+  --purple: #a78bfa;
+  --blue: var(--cyan);
+  --danger-strong: var(--danger);
+  --font-display: var(--mono);
+  --font-body: var(--sans);
+  --font-mono: var(--mono);
+  --muted: var(--text-dim);
+  --line: var(--border);
+}
+:root[data-theme="light"] {
+  --surface: var(--bg-elev);
+  --surface-hover: var(--bg-elev-2);
+  --surface-raised: var(--bg-elev-2);
+  --accent: var(--cyan);
+  --accent-strong: var(--cyan);
+  --accent-ink: #fff;
+  --teal: var(--green);
+  --purple: #6948b4;
+  --blue: var(--cyan);
+  --danger-strong: var(--danger);
+  --muted: var(--text-dim);
+  --line: var(--border);
+}
+body.password-site, body.img-viewer-site {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+}
+.password-site .app-header {
+  background: var(--header-bg);
+  border-color: var(--border-soft);
+}
+.password-site .brand-icon {
+  background: var(--cyan-dim);
+  color: var(--cyan);
+}
+.password-site :is(.brand-text h1, .panel-title, .empty-title, .card h3) {
+  font-family: var(--mono);
+}
+.password-site .panel-eyebrow {
+  font-family: var(--mono);
+  color: var(--cyan);
+  text-transform: lowercase;
+}
+.password-site .panel-eyebrow::before {
+  content: "// ";
+  color: var(--text-faint);
+}
+.password-site .btn-primary {
+  background: var(--brand-green);
+  border-color: var(--brand-green);
+  color: #071b14;
+  font-family: var(--mono);
+}
+.password-site .btn-primary:hover {
+  background: #67e8b0;
+  border-color: #67e8b0;
+}
+.password-site input:focus {
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 3px var(--cyan-dim);
+}
+.img-viewer-site :is(h1, h2, h3, .brand, .eyebrow, .download) {
+  font-family: var(--mono);
+}
+.img-viewer-site .hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+.img-viewer-site h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  letter-spacing: -0.01em;
+}
+.img-viewer-site .eyebrow {
+  font-size: .75rem;
+  letter-spacing: .06em;
+  color: var(--cyan);
+}
+.img-viewer-site .eyebrow::before {
+  content: "// ";
+  color: var(--text-faint);
+}
+.img-viewer-site .download,
+[data-theme="light"] .img-viewer-site .download {
+  background: var(--brand-green);
+  color: #071b14;
+  border-radius: 8px;
+}
+.img-viewer-site .download:hover,
+[data-theme="light"] .img-viewer-site .download:hover {
+  background: #67e8b0;
+}
+.img-viewer-site .screenshot,
+[data-theme="light"] .img-viewer-site .screenshot {
+  background: var(--bg-elev);
+  border-color: var(--border);
+}
+.img-viewer-site a:focus-visible,
+.img-viewer-site summary:focus-visible {
+  outline-color: var(--cyan);
+}
+.password-site :is(.tagline, .empty-state, .search-bar i, .date) {
+  color: var(--text-dim);
+}
+.password-site input::placeholder {
+  color: var(--text-dim);
+  opacity: 1;
+}

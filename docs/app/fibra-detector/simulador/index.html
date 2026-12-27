@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Demostración | Detector Fibra Óptica - CTR</title>
+  <link rel="stylesheet" href="styles.css?v=20261227T183543">
+  <script src="simulator.js?v=20261227T183543" defer></script>
+</head>
+<body>
+  <header class="site-header"><a href="../">Detector Fibra Óptica - CTR</a><span>Demostración pública</span></header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <span class="eyebrow">Acceso de revisión · Sin VPN ni contraseña</span>
+      <h1 id="page-title">Prueba la extensión con datos ficticios</h1>
+      <p>Esta página reproduce la consulta de ofertas. No pertenece al sistema CTR real y no contiene datos de clientes ni credenciales.</p>
+      <ol>
+        <li>Instala la extensión que vas a probar en Chrome, Edge o Firefox de escritorio y recarga esta página.</li>
+        <li>Selecciona <strong>Con fibra</strong> y pulsa <strong>Buscar</strong> o Enter. La extensión debe resaltar la recomendación y mostrar «¡Oportunidad única!».</li>
+        <li>Cierra la alerta con <strong>Entendido</strong>. Selecciona <strong>Sin fibra</strong> y pulsa <strong>Buscar</strong>: no debe aparecer una alerta de fibra.</li>
+        <li>Selecciona <strong>Otro cliente con fibra</strong> y pulsa <strong>Buscar</strong> para comprobar un segundo caso positivo.</li>
+        <li>Abre el icono de la extensión para consultar la última oferta y el estado de conexión. La detección automática no requiere vincular una cuenta; la vinculación y las pruebas desde la extensión requieren una cuenta autorizada.</li>
+      </ol>
+      <p class="notice">La página no genera alertas ni envía peticiones a Call Project por sí misma. La extensión instalada puede enviar señales de actividad y detecciones a su servidor configurado con el ID ficticio E9800001. Repetir la misma consulta puede mostrar la alerta local sin crear una nueva detección en el servidor. No ingreses datos reales.</p>
+    </section>
+    <app-cabecera-menu><div class="session-info"><div><strong>Consulta de ofertas</strong><p>Entorno de demostración</p></div><div class="inner-div">👤 E9800001 - ALEX DEMOSTRACION</div></div></app-cabecera-menu>
+    <app-consulta-ofertas>
+      <section class="workspace" aria-labelledby="search-title">
+        <h2 id="search-title">Consulta de prueba</h2>
+        <div class="cases" role="group" aria-label="Casos de prueba">
+          <button type="button" class="case" data-case="fiber" aria-pressed="true">Con fibra</button>
+          <button type="button" class="case" data-case="without-fiber" aria-pressed="false">Sin fibra</button>
+          <button type="button" class="case" data-case="second-fiber" aria-pressed="false">Otro cliente con fibra</button>
+        </div>
+        <form id="search-form">
+          <label>Tipo<select name="documentType"><option>DNI</option></select></label>
+          <label>Documento ficticio<input id="documentNumber" name="documentNumber" value="00000001" readonly></label>
+          <label>Línea ficticia<input id="line" name="line" value="" readonly></label>
+          <button class="primary" type="submit">Buscar</button>
+          <button type="button" id="clear">Limpiar</button>
+        </form>
+        <p id="search-status" role="status">Caso preparado. Pulsa Buscar.</p>
+        <section class="client-data" aria-label="Datos ficticios del cliente" hidden><h3>Datos del cliente</h3><p id="client-name"></p><p id="client-reference"></p></section>
+        <div class="table-wrapper"><table aria-label="Recomendaciones de la consulta"><thead><tr><th>Línea</th><th>Cuenta</th><th>Contrato</th><th>Recomendación</th></tr></thead><tbody id="recommendations"></tbody></table></div>
+      </section>
+    </app-consulta-ofertas>
+    <footer>La detección visual funciona aunque Call Project no esté disponible. El envío y el seguimiento requieren conexión. <a href="../privacy-policy.html">Política de privacidad</a></footer>
+  </main>
+</body>
+</html>

@@ -615,3 +615,33 @@ input[type="file"]::file-selector-button {
     grid-template-columns: 1fr;
   }
 }
+
+/* Tema claro y selector compartido */
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f6f8fc;
+  --surface: #fff;
+  --surface-hover: #eef3f8;
+  --surface-raised: #e8eef5;
+  --border: #cbd6e2;
+  --border-soft: #dce4ec;
+  --text: #17263a;
+  --text-dim: #43566c;
+  --text-faint: #596b80;
+  --accent: #94601c;
+  --accent-strong: #7a4a0e;
+  --accent-ink: #fff;
+  --teal: #087768;
+  --purple: #6948b4;
+  --blue: #175e9c;
+  --danger: #b3342b;
+  --danger-strong: #a42c25;
+}
+[data-theme="light"] .app-header { background: rgba(246, 248, 252, 0.95); }
+.brand-text { min-width: 0; }
+.brand .standalone-theme-switch { margin-left: auto; flex-shrink: 0; }
+@media (max-width: 480px) {
+  .brand { gap: 8px; padding-inline: 12px; }
+  .brand-text h1 { font-size: 1rem; }
+  .tagline { font-size: .7rem; }
+}

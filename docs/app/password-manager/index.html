@@ -2,6 +2,8 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="/app/shared/theme-init.js?v=20261227T183543"></script>
     <title>Password Manager</title>
     <script src="https://app.frankgp.com/api/stat/tracker.js" type="module"></script>
     <script src="https://stats.frankgp.com/tracker.js" data-site="xpkveqec" async></script>
@@ -13,10 +15,17 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./style.css?2026_08_001" />
+    <link rel="stylesheet" href="./style.css?2026_08_002&v=20261227T183543" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/theme.css?v=20261227T183543">
+  <link rel="stylesheet" href="/app/shared/standalone-brand.css?v=20261227T183543">
+  <link rel="stylesheet" href="/app/shared/theme-controls.css?v=20261227T183543" />
+    <script src="/app/shared/theme.js?v=20261227T183543" defer></script>
   </head>
 
-  <body>
+  <body class="password-site">
     <div class="app">
       <header class="app-header">
         <div class="brand">
@@ -38,6 +47,45 @@
             <h1>Password Manager</h1>
             <p class="tagline">Tu bóveda local — todo se guarda cifrado en este navegador</p>
           </div>
+          <button type="button" class="standalone-theme-switch" data-theme-toggle aria-label="Cambiar tema de color" aria-pressed="false"><span class="theme-light"><!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-sun"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg>
+</span><span class="theme-dark"><!-- @license lucide-static v1.96.0 - ISC -->
+<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-moon"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</svg>
+</span></button>
         </div>
       </header>
 
@@ -101,6 +149,6 @@
 
     <div id="toast"></div>
 
-    <script src="./script.js?2026_08_001"></script>
+    <script src="./script.js?2026_08_001&v=20261227T183543"></script>
   </body>
 </html>

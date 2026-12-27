@@ -18,7 +18,7 @@ const SITE_DATA = {
     "portfolio": "/portfolio/",
     "services": "/services/",
     "cv": "/cv/",
-    "cvPdf": "/cv/cv_franklin_gomez_fullstack.pdf"
+    "cvPdf": "/cv/cv_franklin_gomez_developer.pdf"
   },
   "location": "Remoto · Perú",
   "pages": [
@@ -39,8 +39,12 @@ const SITE_DATA = {
       "url": "/cv/"
     },
     {
+      "label": "Enlaces cortos",
+      "url": "/links/"
+    },
+    {
       "label": "Style Guide",
-      "url": "/styleguide.html"
+      "url": "/pages/styleguide.html"
     },
     {
       "label": "404 Page",
@@ -411,12 +415,7 @@ const SITE_DATA = {
         "TypeORM",
         "Firebase Cloud Messaging"
       ],
-      "links": [
-        {
-          "label": "Ver proyecto",
-          "url": "https://frankgp.com/fibra-detector"
-        }
-      ],
+      "links": [],
       "date": "NOV 2026",
       "role": "Mobile & Full Stack Developer · Freelance",
       "client": "Call Project",
